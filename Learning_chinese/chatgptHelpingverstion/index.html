@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese and English Learning Flashcard</title>
+
+    <style>
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            width: 100vw;
+            background: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: "Dancing Script", cursive;
+            overflow-x: hidden;
+        }
+
+        /* Container */
+        .container {
+            position: relative;
+            width: 90vw;
+            max-width: 800px;
+            height: 80vh;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            overflow: hidden;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1.2s ease-in-out forwards;
+        }
+
+        /* Heading */
+        .container h1 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 20px;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+            animation-delay: 0.3s;
+        }
+
+        /* Paragraph */
+        .container p {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0;
+            animation: fadeInUp 1s ease forwards;
+            animation-delay: 0.6s;
+        }
+
+        /* Teacher Image */
+        .teacher {
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            max-height: 60%;
+            animation: float 3s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        /* Button Block */
+        .button-block {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin-top: auto;
+        }
+
+        .button-block a {
+            display: inline-block;
+            border: 5px solid rgba(126, 126, 125, 0.8);
+            padding: 50px;
+            border-radius: 50%;
+            text-decoration: none;
+            color: white;
+            background-color: rgba(229, 255, 0, 0.5);
+            font-size: 1.5rem;
+            font-weight: bolder;
+            transition: all 0.3s ease;
+        }
+
+        .button-block a:hover {
+            transform: scale(1.1) rotate(10deg);
+            opacity: 0.8;
+            border: 2px dotted red;
+        }
+
+        .button-block a:active {
+            transform: scale(0.9);
+            border: 2px solid red;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+
+            100% {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container h1 {
+                font-size: 2rem;
+            }
+
+            .container p {
+                font-size: 1rem;
+            }
+
+            .teacher {
+                max-height: 40%;
+                right: 10px;
+            }
+
+            .button-block a {
+                padding: 40px;
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container h1 {
+                font-size: 1.5rem;
+            }
+
+            .container p {
+                font-size: 0.9rem;
+            }
+
+            .button-block a {
+                padding: 30px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container" draggable="false">
+        <h1 draggable="false">LEARN THE BEST PROCESS</h1>
+        <p>Welcome! You are one step closer to discovering the optimal path to learning success.</p>
+        <img src="../asset/image/teacher_inro.png" alt="teacher logo" class="teacher" draggable="false">
+        <div class="button-block"><a href="./selcet.html"> > </a></div>
+    </div>
+</body>
+
+</html>

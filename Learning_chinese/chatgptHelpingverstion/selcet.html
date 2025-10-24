@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Select Your Course | Bro Learning Method</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Poppins:wght@500;600&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scrollbar-width: none;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: "Poppins", sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* ---------- CONTAINER ---------- */
+        .container {
+            position: relative;
+            height: 84vh;
+            width: 90vw;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 20px;
+            color: white;
+            overflow: hidden;
+            box-shadow: 0 0 40px rgba(255, 255, 255, 0.05);
+            animation: fadeIn 1.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.96);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .container>h1 {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 2rem;
+            letter-spacing: 1px;
+            font-family: cursive;
+            animation: slideDown 1s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-40px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* ---------- COURSE BOX ---------- */
+        .course-container {
+            margin: 60px auto 0 auto;
+            margin-top: 60px;
+            width: 55vw;
+            max-height: 60vh;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 25px;
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+            scrollbar-width: none;
+            padding: 25px;
+            animation: slideUp 1.2s ease forwards;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .course-container ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .course-container ul li {
+            margin: 15px 0px;
+        }
+
+        .course {
+            display: block;
+            width: 100%;
+            padding: 18px;
+            text-decoration: none;
+            background: linear-gradient(90deg, #b71c1c, #f44336);
+            color: white;
+            font-size: 1.2rem;
+            text-align: center;
+            border-radius: 15px;
+            font-weight: 600;
+            transition: all 0.3s ease-in-out;
+            transform: scale(0.96);
+            box-shadow: 0 2px 8px rgba(255, 0, 0, 0.2);
+        }
+
+        .course:hover {
+            transform: scale(1.02);
+            background: linear-gradient(90deg, #ff5252, #ff1744);
+            box-shadow: 0 5px 12px rgba(255, 255, 255, 0.2);
+        }
+
+        /* ---------- TEACHER ---------- */
+        .teacherMove {
+            position: absolute;
+            height: 680px;
+            right: 40px;
+            bottom: 0;
+            opacity: 0;
+            animation: teacherEnter 2s ease forwards 0.8s;
+            user-select: none;
+        }
+
+        @keyframes teacherEnter {
+            from {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 900px) {
+            .container {
+                width: 95%;
+                height: auto;
+                padding-bottom: 40px;
+            }
+
+            .teacherMove {
+                position: static;
+                /* display: block; */
+                margin: 30px auto 0;
+                height: 250px;
+            }
+
+            .course-container {
+                width: 85%;
+                margin: 20px auto;
+                max-height: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Selecting Your Course</h1>
+
+        <div class="course-container">
+            <ul>
+                <li><a href="#" class="course">Language</a></li>
+                <li><a href="#" class="course">Website Development</a></li>
+                <li><a href="#" class="course">Game Development & Designing</a></li>
+                <li><a href="#" class="course">YouTube</a></li>
+                <li><a href="#" class="course">Fitness & Mind Control</a></li>
+            </ul>
+        </div>
+
+        <img src="../asset/image/teacher_inro.png" alt="Teacher" class="teacherMove" draggable="false">
+    </div>
+</body>
+
+</html>
